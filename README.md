@@ -1,13 +1,17 @@
-#Manifesto: Os 10 Mandamentos do uso Ético de uma IA
+#Manifesto: Os 10 Mandamentos do uso Ético de uma IA#
+
 Como usamos Inteligência Artificial na [Nome da Empresa] com
 responsabilidade, segurança e respeito à LGPD.
-#1. Dados Pessoais são Sagrados (Fator LGPD)
+
+#1. Dados Pessoais são Sagrados (Fator LGPD)#
+
 Nunca, em hipótese alguma, insira dados pessoais de clientes, parceiros ou
 colaboradores em IAs públicas (como ChatGPT gratuito). Se a informação
 identifica uma pessoa (CPF, e-mail, telefone, endereço, histórico de saúde), ela
 não pode ser usada no prompt. Proteger a privacidade é nossa prioridade
 absoluta.
-#2. Segredos da Empresa não saem de Casa
+
+#2. Segredos da Empresa não saem de Casa#
 Informações estratégicas, senhas, códigos-fonte proprietários, dados financeiros
 não públicos e minutas de contratos são confidenciais. Alimentar uma IA com
 esses dados é o mesmo que publicá-los na internet. Mantenha o sigilo.
